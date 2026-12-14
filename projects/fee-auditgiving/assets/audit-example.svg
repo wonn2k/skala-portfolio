@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
+  <title id="title">수수료 지급 검증 예시</title>
+  <desc id="description">정책 P-01의 단가 30,000원과 정산 F8의 실제 지급액 25,000원을 대조한 결과, 차액은 마이너스 5,000원입니다.</desc>
+  <rect width="960" height="340" rx="20" fill="#17222d"/>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif">
+    <text x="36" y="54" font-size="28" font-weight="700" fill="#f9fafb">수수료 지급 검증</text>
+    <text x="37" y="88" font-size="17" fill="#b6c8d6">합성 정산 예제 · A-002</text>
+    <rect x="36" y="121" width="268" height="172" rx="13" fill="#243646"/>
+    <rect x="346" y="121" width="268" height="172" rx="13" fill="#243646"/>
+    <rect x="656" y="121" width="268" height="172" rx="13" fill="#392e29"/>
+    <g fill="none" stroke="#91a8ba" stroke-width="2">
+      <path d="M312 208h25m-8-7 8 7-8 7"/>
+      <path d="M622 208h25m-8-7 8 7-8 7"/>
+    </g>
+    <g fill="#bdd4e4" font-size="16">
+      <text x="56" y="157">정책 근거</text>
+      <text x="366" y="157">지급 근거</text>
+      <text x="56" y="196">P-01 · 2월 접수</text>
+      <text x="366" y="196">정산!F8</text>
+    </g>
+    <g fill="#ffc7a1" font-size="16">
+      <text x="676" y="157">검증 결과</text>
+      <text x="676" y="196">위반 후보 · 차액</text>
+    </g>
+    <g fill="#f9fafb" font-size="29" font-weight="700">
+      <text x="56" y="251">30,000원</text>
+      <text x="366" y="251">25,000원</text>
+      <text x="676" y="251">−5,000원</text>
+    </g>
+  </g>
+</svg>
